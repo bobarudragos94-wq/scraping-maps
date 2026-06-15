@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+rezultate.csv
+rezultate.json
+*.out.csv
